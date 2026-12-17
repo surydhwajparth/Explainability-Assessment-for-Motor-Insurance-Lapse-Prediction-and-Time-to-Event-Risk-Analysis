@@ -4,7 +4,7 @@ Code, results and figures for the paper:
 
 > P. Surydhwaj, M. K. Pandey, S. Sanyam, K. Yadav, Neeraj Kumar, R. Perry, Mayank.
 > **A Two-Phase Explainability Assessment for Motor Insurance Lapse Prediction and Time-to-Event Risk Analysis.**
-> icSoftComp 2026, Paper ID 491. <!-- TODO: add proceedings volume, pages and DOI once published -->
+> Accepted in the 8th International Conference on Soft Computing and its Engineering Applications from 8-10 December 2026, at Singapore (icSoftComp 2026). <!-- TODO: add proceedings volume, pages and DOI once published -->
 
 The framework answers three questions for each policyholder: **who** is likely to lapse (Phase I – classification),
 **when** the lapse may occur (Phase II – survival analysis), and **why** (SHAP-based explainability in both phases).
