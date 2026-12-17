@@ -1,0 +1,2 @@
+raw_rows,unique_customers,customers_ever_lapse,lapsed_missing_event_date,lapsed_before_baseline,primary_survival_customers,primary_events,primary_event_rate
+105555,53502,20556,2255,9,51238,18292,0.35700066357000665

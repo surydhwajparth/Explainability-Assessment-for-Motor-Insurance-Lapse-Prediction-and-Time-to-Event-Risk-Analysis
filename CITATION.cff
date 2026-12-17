@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "A Two-Phase Explainability Assessment for Motor Insurance Lapse Prediction and Time-to-Event Risk Analysis"
+authors:
+  - family-names: Surydhwaj
+    given-names: Parth
+    orcid: "https://orcid.org/0009-0001-4311-1902"
+  - family-names: Pandey
+    given-names: Manish Kumar
+    orcid: "https://orcid.org/0000-0002-6943-6991"
+  - family-names: Sanyam
+    given-names: Sanchit
+  - family-names: Yadav
+    given-names: Kamlesh
+  - name: Neeraj Kumar
+  - family-names: Perry
+    given-names: Randall
+  - name: Mayank
+preferred-citation:
+  type: conference-paper
+  title: "A Two-Phase Explainability Assessment for Motor Insurance Lapse Prediction and Time-to-Event Risk Analysis"
+  authors:
+    - family-names: Surydhwaj
+      given-names: Parth
+    - family-names: Pandey
+      given-names: Manish Kumar
+    - family-names: Sanyam
+      given-names: Sanchit
+    - family-names: Yadav
+      given-names: Kamlesh
+    - name: Neeraj Kumar
+    - family-names: Perry
+      given-names: Randall
+    - name: Mayank
+  conference:
+    name: "icSoftComp 2026"
+  year: 2026
+  # doi: TODO add once published

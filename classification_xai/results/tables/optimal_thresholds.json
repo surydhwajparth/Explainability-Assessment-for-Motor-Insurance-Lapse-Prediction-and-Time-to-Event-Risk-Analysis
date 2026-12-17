@@ -1,0 +1,10 @@
+{
+  "optimal_thresholds": {
+    "Logistic Regression": 0.58,
+    "LightGBM": 0.635,
+    "XGBoost": 0.63,
+    "Neural Network": 0.5599999999999999,
+    "Stacked Ensemble": 0.725
+  },
+  "evaluation_objective": "maximize validation F1 + AUC score"
+}

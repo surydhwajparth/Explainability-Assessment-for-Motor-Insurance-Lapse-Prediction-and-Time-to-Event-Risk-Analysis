@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data (download separately, see README)
+Motor vehicle insurance data.csv
+*.csv.zip
+
+
+# Trained models and run diagnostics
+survival_xai/results/models/
+survival_xai/results/details/
+*.pkl
+*.npz
+*.pt
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
